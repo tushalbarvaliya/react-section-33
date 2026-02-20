@@ -10,7 +10,6 @@ const Modal: React.FC<{
       <div className={style.backdrop} onClick={props.onClose}></div>
       <dialog className={style.modal} open>
         {props.children}
-        <button onClick={props.onClose}>close</button>
       </dialog>
     </>
   );
