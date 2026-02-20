@@ -29,15 +29,15 @@ const PostsList: React.FC<{
       )}
       {posts.length > 0 && (
         <ul className={classes.posts}>
-          {posts.map((item,index) => (
+          {posts.map((item, index) => (
             <Post key={index} author={item.author} body={item.body}></Post>
           ))}
         </ul>
       )}
       {posts.length == 0 && (
         <div>
-          <p>No Post Created Yet.</p>
-          <p>Please Create One.</p>
+          <h1 style={{ textAlign: "center" }}>No Post Created Yet.</h1>
+          <p style={{ textAlign: "center" }}>Please Create One.</p>
         </div>
       )}
     </>
