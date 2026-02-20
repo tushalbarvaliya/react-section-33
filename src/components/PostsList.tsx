@@ -1,20 +1,19 @@
-import React, { useState } from "react";
+import React from "react";
 import Post from "./Post";
 import classes from "./PostsList.module.css";
 import NewPost from "./NewPost";
 import Modal from "./Modal";
-const PostsList: React.FC = () => {
-  const [modalOpen, setModalOpen] = useState(true);
-  const showModal = (): void => {
-    setModalOpen(true);
-  };
-  const closeModal = () => {
-    setModalOpen(false);
-  };
+
+
+const PostsList: React.FC<{
+  modalOpen: boolean;
+  showModal: () => void;
+  closeModal: () => void;
+}> = (props) => {
   return (
     <>
-      {modalOpen && (
-        <Modal onOpen={showModal} onClose={closeModal}>
+      {props.modalOpen && (
+        <Modal onOpen={props.showModal} onClose={props.closeModal}>
           <NewPost />
         </Modal>
       )}
