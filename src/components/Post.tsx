@@ -1,10 +1,13 @@
 import React from "react";
 import classes from './Post.module.css'
-const Post: React.FC<{ author: string; body: string }> = (props) => {
+import { Link } from "react-router-dom";
+const Post: React.FC<{ author: string; body: string ;id:string}> = (props) => {
   return (
     <li className={classes.post}>
+      <Link to={`${props.id}`}>
       <p className={classes.author}>{props.author}</p>
       <p className={classes.text}>{props.body}</p>
+      </Link>
     </li>
   );
 };

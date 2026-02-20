@@ -17,7 +17,7 @@ const PostsList: React.FC = () => {
       {posts && posts.length > 0 && (
         <ul className={classes.posts}>
           {posts.map((item:{author:string,body:string,id:string}) => (
-            <Post key={item.id} author={item.author} body={item.body}></Post>
+            <Post key={item.id} author={item.author} body={item.body} id={item.id}></Post>
           ))}
         </ul>
       )}

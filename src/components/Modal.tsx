@@ -5,7 +5,7 @@ const Modal: React.FC<{
 }> = (props) => {
   return (
     <>
-      <div className={style.backdrop}></div>
+      <div className={style.backdrop} ></div>
       <dialog className={style.modal} open>
         {props.children}
       </dialog>
