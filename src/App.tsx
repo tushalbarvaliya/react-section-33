@@ -1,11 +1,12 @@
 import type React from "react";
-import Post from "./components/Post";
+import PostsList from "./components/PostsList";
 
 const App: React.FC = () => {
   return (
     <>
-      <h1>Hello World!</h1>
-      <Post />
+      {/* App --> PostList */}
+      {/* PostList --> NewPost & Post */}
+      <PostsList />
     </>
   );
 };

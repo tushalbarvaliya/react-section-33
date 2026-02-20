@@ -1,13 +1,10 @@
 import React from "react";
-
-const names: string[] = ["Max", "React Js Is Awesome."];
-
-const Post: React.FC = () => {
-  // eslint-disable-next-line react-hooks/purity
-  const chosen: string = Math.random() > 0.5 ? names[0] : names[1];
+import classes from './Post.module.css'
+const Post: React.FC<{ author: string; body: string }> = (props) => {
   return (
-    <div>
-      <p>{chosen}</p>
+    <div className={classes.post}>
+      <p className={classes.author}>{props.author}</p>
+      <p className={classes.text}>{props.body}</p>
     </div>
   );
 };
